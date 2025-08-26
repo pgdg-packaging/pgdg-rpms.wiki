@@ -50,6 +50,11 @@ Once Fedora is EOLEd, the following needs to be done:
 * GDAL
 * PostGIS
 
+## GDAL update order
+
+* PostGIS
+* ogr_fdw
+* libosmium
 
 ## Installing libarrow-devel on RHEL 8
 
