@@ -67,6 +67,10 @@ Once Fedora is EOLEd, the following needs to be done:
 * SUSEConnect -p PackageHub/15.5/x86_64
 * SUSEConnect --product sle-module-python3/15.5/x86_64  # For Python 3.11
 
+## SLES 16 install howto
+suseconnect -p PackageHub/16.0/x86_64
+
+
 createrepo: createrepo_c
 
 * uuid, libjson-c5, boost-devel: zypper addrepo https://download.opensuse.org/repositories/devel:/libraries:/c_c++/15.5/devel:libraries:c_c+.repo
