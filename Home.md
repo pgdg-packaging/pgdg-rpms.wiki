@@ -60,16 +60,15 @@ Once Fedora is EOLEd, the following needs to be done:
 
 * dnf module enable subversion-devel subversion
 
+## SLES 16 install howto
+suseconnect -p PackageHub/16.0/x86_64
+
 ## SLES 15 install howto
 
 * SUSEConnect -p sle-module-desktop-applications/15.5/x86_64
 * SUSEConnect -p sle-module-development-tools/15.5/x86_64
 * SUSEConnect -p PackageHub/15.5/x86_64
 * SUSEConnect --product sle-module-python3/15.5/x86_64  # For Python 3.11
-
-## SLES 16 install howto
-suseconnect -p PackageHub/16.0/x86_64
-
 
 createrepo: createrepo_c
 
