@@ -62,6 +62,9 @@ Once Fedora is EOLEd, the following needs to be done:
 
 ## SLES 16 install howto
 suseconnect -p PackageHub/16.0/x86_64
+zypper install rpm-build rpmdevtools
+ln -s /usr/bin/rpmdev-spectool /usr/bin/spectool
+
 
 ## SLES 15 install howto
 
