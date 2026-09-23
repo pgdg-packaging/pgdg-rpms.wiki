@@ -43,7 +43,7 @@ Check the available version before adding a distribution:
 | Fedora 43 / 44 / 45 | 1.98 | supported |
 | Amazon Linux 2023 | up to 1.98 | supported |
 | SLES 16 / openSUSE Leap 16 | 1.98 (`rust1.98`) | supported |
-| RHEL / Rocky / Alma 8, 9, 10 | 1.92 at most | not supported yet. RHEL 10.3 and 9.9 (November 2026) will ship Rust 1.97, so EL10 can be added then. |
+| RHEL / Rocky / Alma 8, 9, 10 | 1.92 at most | not supported yet. RHEL 10.3 and 9.9 (November 2026) will ship Rust 1.97, so EL10 and EL9 can be added then. |
 | SLES 15 / openSUSE Leap 15.6 | 1.77 (measured on Leap 15.6) | not supported |
 
 ## The vendor tarball
