@@ -6,12 +6,13 @@ We try to follow Fedora packaging guidelines as much as possible. The exceptions
 
 * PostgreSQL packages, because PGDG RPMs have parallel installation feature. Please see [https://fedoraproject.org/wiki/Packaging:Guidelines] for more details about packaging guideline
 * GIS stack: We install them to non-standard directories, to benefit from the latest features.
+* Rust packaging: https://github.com/pgdg-packaging/pgdg-rpms/wiki/Packaging-Rust-extensions-(pgrx)
+
 ## Support and EOL policy
 
 * Fedora: We try to add support for upcoming Fedora version as soon as the beta is out. This gives us enough time to prepare for the changes in the new version. A Fedora release is EOL'ed per this upstream policy: https://fedoraproject.org/wiki/Fedora_Release_Life_Cycle.
 
 * RHEL/Rocky: We try to add support for upcoming RHEL version as soon as the beta is out. RHEL is released earlier, so starting RHEL 8, we started using RHEL on the build server. We use CentOS for 6 and 7, with an exception of RHEL 7 on ppc64le. Per https://access.redhat.com/support/policy/updates/errata , RHEL 6 and RHEL 7 won't get any *new* packages (like PostgreSQL 13+ for RHEL 6 and PostgreSQL 16+ for RHEL 7), but we will build updates to the existing packages until the end of the maintenance support ends.
-
 
 ## Fedora to-do
 Once a new Fedora release is out, the following needs to be done:
